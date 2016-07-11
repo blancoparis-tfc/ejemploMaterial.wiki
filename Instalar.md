@@ -12,6 +12,14 @@ ng init
 
 > Lo haremos dentro del directorio
 
+La idea, ahora es compilar el proyecto y levantar el servidor para ver que funciona correctamente.
+
+```
+ng server
+```
+
+> Compila y lanza un servidor.
+
 ## Instalar angular 2- material
 
 Ahora vamos a instalar la libreria de [Angular 2 material](https://github.com/angular/material2)
