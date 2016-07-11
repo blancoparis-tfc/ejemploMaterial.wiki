@@ -67,6 +67,30 @@ module.exports = function(defaults) {
 
 > Al final simplemente añadimo la linea *'@angular2-material/**/*'*, al final del array.
 
+### Configurar SystemJs
+
+Indicar donde se encuentra el paquete, para recuperar el paquete.
+
+```javascript
+const map: any = {
+   '@angular2-material': 'vendor/@angular2-material'
+};
+```
+
+Ahora le indicamos a system donde buscar los paquetes, a system js y coincidiran con los diferentes paquetes.
+
+```javascript
+const materialPkgs: string[] = [
+  'core',
+  'button',
+  'card'
+];
+
+materialPkgs.forEach((pkg) => {
+  packages[`@angular2-material/${pkg}`] = {main: `${pkg}.js`};
+});
+```
+
 ## Actualizar angular cli.
 
 Como estamos trabajando con una versión beta, lo ideal es ir actualizando, para que alcance a la versión de angular 2 que nos interese.
