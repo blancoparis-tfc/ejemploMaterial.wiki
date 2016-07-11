@@ -36,6 +36,37 @@ npm install --save @angular2-material/core @angular2-material/button @angular2-m
 
 > En la siguiente url [paquetes](https://www.npmjs.com/~angular2-material) , podemos ver los paquetes disponibles.
 
+### Establecer el paquete en angular-cli
+
+*angular-cli-build.js*
+``` javascript
+ // Angular-CLI build configuration
+// This file lists all the node_modules files that will be used in a build
+// Also see https://github.com/angular/angular-cli/wiki/3rd-party-libs
+
+/* global require, module */
+
+var Angular2App = require('angular-cli/lib/broccoli/angular2-app');
+
+module.exports = function(defaults) {
+  return new Angular2App(defaults, {
+    vendorNpmFiles: [
+      'systemjs/dist/system-polyfills.js',
+      'systemjs/dist/system.src.js',
+      'zone.js/dist/**/*.+(js|js.map)',
+      'es6-shim/es6-shim.js',
+      'reflect-metadata/**/*.+(ts|js|js.map)',
+      'rxjs/**/*.+(js|js.map)',
+      '@angular/**/*.+(js|js.map)',
+      '@angular2-material/**/*'
+    ]
+  });
+};
+
+```
+
+> Al final simplemente añadimo la linea *'@angular2-material/**/*'*, al final del array.
+
 ## Actualizar angular cli.
 
 Como estamos trabajando con una versión beta, lo ideal es ir actualizando, para que alcance a la versión de angular 2 que nos interese.
