@@ -11,6 +11,19 @@ ng init
 ```
 > Lo haremos dentro del directorio
 
+## Instalar angular 2- material
+
+Ahora vamos a instalar la libreria de [Angular 2 material](https://github.com/angular/material2)
+
+> Tambien se encuentra en beta.
+
+### Instalamos los paquetes
+
+Aqui vamos a instalar los paquetes.
+```
+npm install --save @angular2-material/core @angular2-material/button @angular2-material/card
+```
+> En la siguiente url [paquetes](https://www.npmjs.com/~angular2-material) , podemos ver los paquetes disponibles.
 ## Actualizar angular cli.
 
 Como estamos trabajando con una versión beta, lo ideal es ir actualizando, para que alcance a la versión de angular 2 que nos interese.
