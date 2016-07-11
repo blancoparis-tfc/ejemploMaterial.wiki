@@ -91,6 +91,8 @@ materialPkgs.forEach((pkg) => {
 });
 ```
 
+Ejemplo de configuración [systemjs.ts](https://github.com/blancoparis-tfc/ejemploMaterial/blob/master/src/system-config.ts)
+
 ## Actualizar angular cli.
 
 Como estamos trabajando con una versión beta, lo ideal es ir actualizando, para que alcance a la versión de angular 2 que nos interese.
